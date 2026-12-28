@@ -24,6 +24,7 @@ Thumbs.db
 /docs/
 *.docx
 *.pdf
+!/documents/*.pdf
 *.zip
 *.7z
 *.tar

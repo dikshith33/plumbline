@@ -24,7 +24,6 @@ Thumbs.db
 /docs/
 *.docx
 *.pdf
-!/documents/*.pdf
 *.zip
 *.7z
 *.tar
@@ -41,5 +40,5 @@ Thumbs.db
 /_updated_inspect/
 /_lo_profile/
 /_rendered_plumbline/
-# For the team only
-/documents/9_Team_Document.pdf
+# PDF documents stay on the computers of the team
+/documents/
